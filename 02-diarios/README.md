@@ -1,15 +1,14 @@
-# E07 e E11 — Equipe e diários de bordo
+# E07 e E11 — Diários de bordo completos
 
-Foram recebidos **seis diários de bordo preenchidos**, referentes aos encontros de agosto e setembro de 2026, além do registro da Sprint Review.
+Todos os seis diários recebidos estão disponíveis **para leitura integral**:
 
-| Integrante | Contribuições registradas |
+| Diário | Acesso |
 |---|---|
-| Hiandra Evellyn Ferreira Bispo | Diários, pesquisas, documentação, participação em eventos e apoio à qualidade e à governança |
-| Jeyson Cândido Alves | Planejamento, reuniões, apresentações, acompanhamento das tarefas e apoio técnico |
-| Letícia Brondi Carvalheiro | Desenvolvimento e melhorias do frontend, correções de interface e apresentações |
-| Maria Clara Ferreira Lima | Testes internos de qualidade, identificação de problemas e roteiros de teste |
-| Taíssa De Pieri Ribeiro De Souza | Backend/Laravel, HostGator, integração técnica, apresentações e relatório final |
+| Diário de Bordo 1 | [Abrir documento completo](documentos/diario-01-integral.md) |
+| Diário de Bordo 2 | [Abrir documento completo](documentos/diario-02-integral.md) |
+| Diário de Bordo 3 | [Abrir documento completo](documentos/diario-03-integral.md) |
+| Diário de Bordo 4 | [Abrir documento completo](documentos/diario-04-integral.md) |
+| Diário de Bordo 5 | [Abrir documento completo](documentos/diario-05-integral.md) |
+| Diário de Bordo 6 | [Abrir documento completo](documentos/diario-06-integral.md) |
 
-Os registros mostram também que o grupo reorganizou as responsabilidades e o acompanhamento das tarefas para melhorar o desenvolvimento.
-
-A íntegra dos diários e atas, com dados acadêmicos internos, permanece disponível à equipe e ao professor por canal restrito.
+Os registros mostram o planejamento, a divisão de tarefas, as dificuldades e as decisões tomadas durante as atividades. Dados pessoais e identificadores internos são ocultados quando identificados. As tabelas de horas podem sofrer alterações visuais na extração de texto; o PDF original permanece disponível para conferência institucional.
