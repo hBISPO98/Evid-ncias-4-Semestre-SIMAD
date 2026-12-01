@@ -1,9 +1,9 @@
-# E05 — Sprints e acompanhamento
+# E05 — Sprints, atas e acompanhamento
 
-**Fontes:** Sprint 01 — MVP SIMAD; Sprint Review 1; seis Diários de Bordo; planilha SIMAD SPRINT.
+**Documento integral disponibilizado:**
 
-Os registros descrevem a migração para Laravel/PHP, publicação na HostGator, manutenção da estrutura de 18 tabelas, correções do frontend e implantação de rotinas de verificação.
+- [Sprint Review 1 — texto completo por páginas](documentos/sprint-review-01-integral.md).
 
-A equipe ajustou o fluxo de distribuição das tarefas ao longo do semestre. As atas representam resultados relatados pela própria equipe, não uma auditoria independente.
+**Outros documentos relacionados:** [Lista MoSCoW completa](../01-planejamento/documentos/priorizacao-moscow-integral.md), [Diários de Bordo 1 a 6](../02-diarios/README.md).
 
-A validação com agentes e moradores está prevista para o 5º semestre.
+O documento registra atividades de migração para Laravel, configuração de hospedagem e testes internos. A aprovação técnica relatada na Sprint Review não deve ser confundida com homologação por agentes da Defesa Civil ou moradores, prevista para etapa posterior.
