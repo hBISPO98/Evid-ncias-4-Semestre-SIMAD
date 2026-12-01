@@ -1,9 +1,10 @@
-# E05 — Sprints, atas e acompanhamento
+# E05 — Sprints: documentos completos
 
-**Documento integral disponibilizado:**
+| Documento | Leitura integral |
+|---|---|
+| Sprint Review 1 | [Abrir](documentos/sprint-review-01-integral.md) |
+| Plano de Prototipação e Validação do MVP | [Abrir](documentos/plano-prototipacao-mvp-integral.md) |
+| MoSCoW | [Abrir](../01-planejamento/documentos/priorizacao-moscow-integral.md) |
+| Diários de Bordo 1–6 | [Abrir índice](../02-diarios/README.md) |
 
-- [Sprint Review 1 — texto completo por páginas](documentos/sprint-review-01-integral.md).
-
-**Outros documentos relacionados:** [Lista MoSCoW completa](../01-planejamento/documentos/priorizacao-moscow-integral.md), [Diários de Bordo 1 a 6](../02-diarios/README.md).
-
-O documento registra atividades de migração para Laravel, configuração de hospedagem e testes internos. A aprovação técnica relatada na Sprint Review não deve ser confundida com homologação por agentes da Defesa Civil ou moradores, prevista para etapa posterior.
+As descrições de testes e implantação nos registros são relatos da equipe acadêmica. Os ensaios internos não constituem homologação por moradores ou agentes externos.
