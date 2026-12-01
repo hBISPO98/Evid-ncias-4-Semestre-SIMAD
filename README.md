@@ -6,6 +6,23 @@ Este repositório reúne sínteses públicas, capturas selecionadas e links de c
 
 > **Limite da validação:** no 4º semestre, os testes foram realizados internamente pela equipe. A validação formal com moradores e agentes da Defesa Civil está prevista para o 5º semestre. Publicação do site não equivale a homologação institucional.
 
+## Documentos completos disponíveis no GitHub
+
+**Agora há 15 documentos publicados em versão textual integral**, com separação das páginas e ocultação de alguns identificadores. Clique nos nomes para conferir o texto original, sem depender de sínteses:
+
+- [Planejamento do Projeto SIMAD V1](01-planejamento/documentos/planejamento-projeto-integral.md)
+- [Lista de Priorização MoSCoW](01-planejamento/documentos/priorizacao-moscow-integral.md)
+- [Ficha Resumo do Projeto](01-planejamento/documentos/ficha-resumo-integral.md)
+- [Dados do Projeto de Extensão](01-planejamento/documentos/dados-projeto-extensao-integral.md)
+- [Diários de Bordo 1 a 6](02-diarios/README.md)
+- [Sprint Review 1](03-sprints/documentos/sprint-review-01-integral.md)
+- [Plano de Prototipação e Validação do MVP](03-sprints/documentos/plano-prototipacao-mvp-integral.md)
+- [Relatório Final do Projeto de Extensão III](07-apresentacoes/documentos/relatorio-final-projeto-extensao-iii-integral.md)
+- [Roteiro do World Café](07-apresentacoes/documentos/roteiro-world-cafe-integral.md)
+- [Checklist de Aceite e Governança do Piloto](09-governanca/documentos/checklist-governanca-piloto-integral.md)
+
+**PDFs originais:** as transcrições preservam o conteúdo textual, mas podem perder o aspecto visual de tabelas, figuras e formulários. A versão integral em PDF, com a diagramação preservada e revisão de identificadores, deve ser enviada separadamente para estas mesmas pastas. Relatórios com detalhes de segurança ainda não verificados permanecem restritos.
+
 ## Índice das evidências
 
 | Código | Assunto | Comprovação |
