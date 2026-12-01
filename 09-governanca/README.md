@@ -1,9 +1,8 @@
-# E18 e E19 — Governança e documentação
+# E18 e E19 — Governança e documentação completa
 
-**Fontes:** Checklist de Aceite e Governança do Piloto SIMAD; Documentação Completa e Interativa SIMAD; Dados do Projeto de Extensão.
+| Material | Acesso |
+|---|---|
+| Checklist de Aceite e Governança do Piloto | [Ler conteúdo textual completo](documentos/checklist-governanca-piloto-integral.md) |
+| Página de privacidade publicada | [Acessar](https://simad.defesacivilmunicipal.com.br/privacidade) |
 
-O conjunto apresenta orientações sobre perfis de usuário, privacidade, fluxos operacionais, critérios para o piloto e continuidade do projeto.
-
-[Consultar a página pública de privacidade](https://simad.defesacivilmunicipal.com.br/privacidade)
-
-**Limitações:** um modelo de termo ou checklist não representa aprovação institucional. Endereços exemplificativos presentes nos rascunhos não são canais oficiais.
+**Observação:** este checklist contém exemplos de texto para a futura etapa piloto. Não deve ser confundido com consentimento efetivamente obtido ou aprovação institucional formal. Alguns canais de contato dos modelos são ilustrativos e não oficiais.
