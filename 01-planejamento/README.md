@@ -1,12 +1,13 @@
-# E01, E02, E17 — Planejamento: documentos para leitura integral
+# E01, E02 e E17 — Documentos completos de planejamento
 
-Os documentos abaixo estão publicados em **versão textual completa**, preservando a ordem das páginas, com ocultações pontuais de dados sensíveis. Não são apenas sínteses.
+Clique no documento para ler **o conteúdo textual completo**, por páginas. O GitHub abre diretamente a íntegra transcrita, não uma síntese.
 
-| Documento | Abrir o texto completo |
+| Documento | Leitura completa |
 |---|---|
-| Planejamento do Projeto SIMAD V1 | [Ler documento completo](documentos/planejamento-projeto-integral.md) |
-| Lista de Priorização MoSCoW | [Ler documento completo](documentos/priorizacao-moscow-integral.md) |
-| Ficha Resumo do Projeto | [Ler documento completo](documentos/ficha-resumo-integral.md) |
-| Sprint Review 1 | [Ver na pasta de sprints](../03-sprints/documentos/sprint-review-01-integral.md) |
+| Planejamento do Projeto SIMAD V1 | [Abrir](documentos/planejamento-projeto-integral.md) |
+| Lista de Priorização MoSCoW | [Abrir](documentos/priorizacao-moscow-integral.md) |
+| Ficha Resumo do Projeto | [Abrir](documentos/ficha-resumo-integral.md) |
+| Dados do Projeto de Extensão | [Abrir](documentos/dados-projeto-extensao-integral.md) |
+| Plano de Prototipação do MVP | [Abrir](../03-sprints/documentos/plano-prototipacao-mvp-integral.md) |
 
-**Observação:** as versões originais em PDF preservam a diagramação e continuam sob guarda da equipe. As versões acima incluem todo o texto extraído e ocultam identificadores pontuais.
+Os arquivos originais em PDF, que preservam tabelas e formatação, são distribuídos separadamente após revisão dos dados sensíveis. A transcrição pode diferir visualmente das tabelas do arquivo original.
