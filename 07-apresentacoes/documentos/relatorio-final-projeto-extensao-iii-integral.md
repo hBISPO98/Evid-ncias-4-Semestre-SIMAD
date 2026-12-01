@@ -1188,3 +1188,469 @@ Quadro 12 — Ferramentas e Tecnologias do Projeto
  (planejado)                nuvem, com backup automático e alta disponibilidade.
  JWT (JSON Web              Autenticação stateless com access token (30 min) e refresh token (7
  Token)                     dias).
+
+ GitHub                     Controle de versão, armazenamento do código e colaboração entre
+                            integrantes.
+ Figma / Lovable            Prototipação das interfaces e planejamento da experiência do usuário.
+ DBeaver                    Modelagem, visualização e gerenciamento do banco de dados.
+ Google Sheets              Gerenciamento do backlog, planejamento das sprints e
+                            acompanhamento de atividades.
+ Draw.io                    Elaboração de diagramas, fluxos e modelagens conceituais.
+                              Fonte: elaborado pelo grupo, 2026.
+
+
+---
+
+### Página 32 de 45
+
+
+6. ​   ELABORAÇÃO DOS PROTÓTIPOS
+
+
+
+6.1. ​ Fluxos de Usuário
+
+Os fluxos de usuário foram definidos para os três perfis do SIMAD: Morador,
+Agente da Defesa Civil e Administrador. A seguir, descrevem-se os fluxos
+principais priorizados para o MVP.
+
+Fluxos do Morador
+   ●​ Primeiro acesso e configuração: acesso à plataforma → cadastro/login →
+      definição do bairro → seleção de tipos de alertas → definição de canais de
+      notificação → painel principal.
+   ●​ Recebimento de alerta: notificação recebida → abertura do alerta →
+      visualização do nível de risco, área afetada e validação → consulta às
+      orientações de segurança.
+   ●​ Registro de ocorrência: acesso a 'Reportar ocorrência' → seleção do tipo
+      de evento → indicação da localização → descrição e fotos (opcional) →
+      envio e geração de protocolo → acompanhamento do status.
+
+
+Fluxos da Defesa Civil (Agente)
+   ●​ Acesso ao painel: autenticação com credenciais institucionais →
+      dashboard operacional.
+   ●​ Triagem de ocorrências: fila de ocorrências → filtragem por
+      tipo/região/prioridade → análise detalhada → classificação de procedência
+      → atualização do status → encerramento ou encaminhamento.
+   ●​ Emissão de alerta: acesso a 'Criar alerta' → seleção da região afetada →
+      definição do nível de risco → inserção da mensagem e orientações →
+      publicação e registro no histórico.
+   ●​ Monitoramento situacional: acesso ao painel situacional → visualização de
+      dados via APIs externas → análise cruzada com ocorrências → decisão
+      sobre alertas ou boletins.
+
+
+Fluxos do Administrador
+   ●​ Configuração territorial: cadastro/edição de bairros e setores → registro de
+      pontos críticos → salvamento com controle de versão.
+   ●​ Gestão de usuários: criação/edição/desativação de usuários → definição
+      de perfis e permissões → registro em log de auditoria.
+   ●​ Gestão de integrações: cadastro de APIs externas → inserção de
+      credenciais → teste de integração → monitoramento de funcionamento.
+
+
+---
+
+### Página 33 de 45
+
+
+6.2. ​ Apresentação dos Protótipos
+
+Os protótipos de interface do sistema foram desenvolvidos utilizando as
+ferramentas Figma e Lovable, cobrindo integralmente as jornadas mapeadas para
+os usuários do MVP. O escopo de telas projetadas engloba a página de
+boas-vindas, telas de login e cadastro, definição de região, painel do morador,
+central de alertas, detalhe do alerta, registro de ocorrência, acompanhamento de
+protocolo, dashboard operacional do agente, fila de ocorrências, criação de alerta
+e painel situacional.
+
+A evolução dessas interfaces reflete o amadurecimento dos requisitos de negócio
+e a transição de um sistema genérico para uma plataforma especializada no
+ecossistema da Defesa Civil. Para evidenciar esse processo metodológico de
+design, detalha-se a seguir o mapeamento comparativo entre as versões iniciais e
+os modelos homologados para as três principais vertentes funcionais da
+aplicação.
+
+
+---
+
+### Página 34 de 45
+
+
+      Figura 6 — Protótipo Inicial da Tela de Registro de Ocorrência (Interface Genérica)
+
+
+
+
+                             Fonte: elaborado pelo grupo, 2026.
+
+
+
+
+Versão Inicial
+
+O sistema operava sob um perfil genérico de usuário, sem distinção de
+permissões ou recursos específicos para a população. O registro de localização
+exigia a inserção manual de dados técnicos de latitude e longitude, o que reduzia
+a usabilidade e aumentava a margem de erro do cidadão. Adicionalmente, não
+havia suporte para anexos visuais.
+
+
+---
+
+### Página 35 de 45
+
+
+  Figura 7 — Protótipo Homologado da Tela de Registro de Ocorrência com Upload de Mídias e
+                                Geolocalização Automatizada
+
+
+
+
+                             Fonte: elaborado pelo grupo, 2026.
+
+
+
+Versão Final
+
+Implementou-se a separação do perfil exclusivo do "Morador". A captura da
+localização foi otimizada por meio da integração com a API do ViaCEP para
+busca automatizada por endereço, bem como o desenvolvimento do botão "Usar
+minha localização atual", acionando o GPS do dispositivo. Por fim, viabilizou-se o
+upload de mídias integrado ao diretório de armazenamento do servidor,
+permitindo que o morador anexe fotos comprobatórias do desastre diretamente no
+ato do registro da ocorrência.
+
+
+---
+
+### Página 36 de 45
+
+
+     Figura 8 — Protótipo Inicial da Mesa de Operações (Listagem Reativa de Chamados)
+
+
+
+
+                            Fonte: elaborado pelo grupo, 2026.
+
+
+
+
+Versão Inicial
+
+A interface apresentava apenas uma listagem simplificada das ocorrências
+subdivididas por estados (recentes, em andamento, risco alto e resolvidas). A
+visualização cartográfica dependia da navegação para uma aba externa de
+"monitoramento", impossibilitando o cruzamento ágil de dados na mesma tela.
+Não existiam recursos analíticos de dados estruturados.
+
+
+---
+
+### Página 37 de 45
+
+
+   Figura 9 — Protótipo Homologado do Dashboard Gerencial com Gráficos Analíticos e Mapa
+                                         Integrado
+
+
+
+
+                             Fonte: elaborado pelo grupo, 2026.
+
+
+
+
+Versão Final
+
+A mesa de operações foi unificada em um Dashboard Gerencial robusto.
+Utilizando a biblioteca Chart.js, foram incorporados três painéis analíticos
+dinâmicos: indicadores de nível de ocorrências segregados por tipo, gráfico em
+formato de pizza mapeando a volumetria de chamados por bairro e um gráfico de
+linha temporal demonstrando a evolução das ocorrências nos últimos 7 dias. O
+mapa interativo foi embutido diretamente na tela centralizada de gestão
+operacional.
+
+
+---
+
+### Página 38 de 45
+
+
+Versão Inicial
+
+O sistema não possuía nenhum mecanismo nativo focado em prevenção ou
+alertas governamentais. A única ação realizável por agentes de controle na
+interface inicial era o cadastro reativo de uma "nova ocorrência".
+
+
+
+   Figura 10 — Interface de Emissão de Alerta Preventivo com Seleção de Bairros e Disparo
+                                         Multicanal
+
+
+
+
+                             Fonte: elaborado pelo grupo, 2026.
+
+
+
+
+Versão Final
+
+Consolidou-se a funcionalidade autônoma de "Emitir Alerta". A interface final foi
+projetada contendo campos para a definição de: título do alerta, descrição
+detalhada do evento, nível de severidade (risco), data e horário limite de validade
+
+
+---
+
+### Página 39 de 45
+
+
+e seleção multiponto dos bairros afetados. Visando à comunicação multicanal
+integrada na arquitetura, adicionou-se uma seção de checkboxes para a escolha
+dos vetores automatizados de envio (notificação em massa via Push Firebase,
+SMS Twilio e e-mail SendGrid).
+
+
+
+6.3. ​ Decisões de Design
+
+   ●​ As decisões de design do SIMAD foram orientadas pela necessidade de
+      criar uma interface simples, legível e adequada ao uso em situações
+      operacionais. Por esse motivo, o sistema prioriza telas objetivas, com
+      informações organizadas e poucos elementos visuais desnecessários.
+
+   ●​ A paleta de cores foi definida com base nos níveis de alerta, utilizando
+      amarelo para atenção, laranja para alerta e vermelho para emergência.
+      Essa escolha facilita a identificação rápida da gravidade das situações
+      apresentadas no sistema.
+
+   ●​ A interface também foi planejada para funcionar em diferentes dispositivos,
+      especialmente smartphones, considerando que parte do uso poderá
+      ocorrer em campo. Além disso, foram adotados critérios de acessibilidade,
+      como contraste adequado e textos legíveis, buscando facilitar a utilização
+      por diferentes perfis de usuários.
+
+   ●​ Outro ponto importante foi a adoção de mapas interativos, permitindo a
+      visualização territorial das ocorrências e pontos críticos. Essa
+      funcionalidade contribui para uma leitura mais clara da situação e auxilia os
+      agentes na tomada de decisão.
+
+
+---
+
+### Página 40 de 45
+
+
+7. ​      VALIDAÇÃO DOS PROTÓTIPOS
+A validação do protótipo foi planejada para verificar a usabilidade, a clareza dos
+fluxos e a aderência do sistema ao escopo do MVP. Para isso, foram definidos
+testes com tarefas orientadas, questionário de avaliação e observação direta da
+interação dos participantes com o sistema.
+
+Nos testes de usabilidade, os participantes deverão executar ações como
+registrar uma ocorrência, consultar chamados cadastrados, atualizar status e
+interpretar a classificação de risco. Durante a execução, serão observados pontos
+de dificuldade, dúvidas de navegação e tempo necessário para concluir cada
+tarefa.
+
+Após os testes, será aplicado um questionário simples, com escala de avaliação e
+campo para comentários, a fim de identificar a percepção dos usuários sobre
+facilidade de uso, clareza das informações e utilidade das funcionalidades
+apresentadas.
+
+A validação será realizada em dois momentos: internamente, com integrantes do
+grupo, para identificar falhas técnicas e inconsistências; e operacionalmente, com
+agentes da Defesa Civil ou usuários com perfil compatível, para avaliar a
+proximidade do protótipo com o contexto real de uso.
+
+
+7.2. Resultados Esperados
+
+Como a validação ainda está em andamento, os resultados apresentados são
+estimativas baseadas nos critérios definidos para o MVP. Espera-se que o registro
+de uma ocorrência seja concluído em até 2 minutos e que, pelo menos, 80% dos
+participantes consigam executar as principais tarefas sem auxílio externo.
+
+Também se espera que a média de satisfação dos usuários seja igual ou superior
+a 8,0 em uma escala de 0 a 10, além de boa compreensão do fluxo de status das
+ocorrências. Esses indicadores permitirão avaliar se o protótipo está adequado
+para continuidade do desenvolvimento.
+
+
+---
+
+### Página 41 de 45
+
+
+7.3. Melhorias Propostas
+
+A partir dos fluxos modelados e das validações internas, foram identificadas
+melhorias para versões futuras do SIMAD. Entre elas, destacam-se a integração
+com APIs meteorológicas externas, a automação dos gatilhos de alerta, a
+implementação de notificações por SMS, e-mail ou push e o aperfeiçoamento dos
+relatórios gerenciais.
+
+Também são propostas melhorias estruturais, como a evolução da arquitetura
+para FastAPI, uso de banco de dados em nuvem e reforço dos mecanismos de
+segurança e auditoria. Para ampliar o uso em campo, recomenda-se ainda o
+desenvolvimento de uma versão PWA ou mobile, além da criação de checklists
+digitais para vistorias operacionais.
+
+Essas melhorias não comprometem o escopo inicial do MVP, mas indicam
+caminhos para tornar o sistema mais completo, escalável e adequado ao uso
+contínuo pela Defesa Civil.
+
+
+---
+
+### Página 42 de 45
+
+
+8. ​   CONSIDERAÇÕES FINAIS
+O desenvolvimento do SIMAD, no âmbito do Projeto de Extensão III, permitiu
+aplicar conhecimentos do curso de Análise e Desenvolvimento de Sistemas em
+uma demanda real da administração pública. Ao longo do projeto, a equipe
+realizou levantamento de requisitos, modelagem de dados, definição de regras de
+negócio, prototipação de interfaces, organização do backlog, planejamento das
+sprints e desenvolvimento do MVP.
+
+Entre os principais resultados, destacam-se a definição dos requisitos funcionais e
+não funcionais, a modelagem dos fluxos operacionais, a criação dos protótipos
+das telas principais e a implementação inicial do sistema com HTML5, CSS3,
+JavaScript Vanilla e PHP. Também foi prevista uma arquitetura evolutiva, com
+possibilidade de migração futura para FastAPI e banco de dados em nuvem.
+
+As principais dificuldades envolveram a complexidade do contexto da Defesa
+Civil, a limitação de tempo para validações com usuários reais e a dependência
+de integrações externas para funcionalidades mais avançadas, como alertas
+automáticos baseados em dados meteorológicos. Para lidar com esses desafios,
+a equipe organizou as atividades em sprints, distribuiu responsabilidades e
+priorizou as funcionalidades essenciais do MVP.
+
+O projeto demonstrou a viabilidade do SIMAD como ferramenta de apoio à
+organização das ocorrências, ao acompanhamento dos atendimentos e à
+visualização   de     informações   operacionais.   Embora   ainda   dependa    de
+aperfeiçoamentos, a solução apresenta potencial para contribuir com a
+modernização dos processos da Defesa Civil de Campo Limpo Paulista.
+
+Como próximos passos, recomenda-se concluir a validação do MVP com usuários
+reais, aprimorar os relatórios, fortalecer os mecanismos de segurança, integrar
+fontes meteorológicas externas e evoluir a arquitetura do sistema para uma
+estrutura mais escalável. Dessa forma, o SIMAD poderá avançar de protótipo
+acadêmico para uma solução mais completa de apoio à gestão municipal de
+riscos e desastres.
+
+
+---
+
+### Página 43 de 45
+
+
+REFERÊNCIAS
+
+BRASIL. Centro Nacional de Monitoramento e Alertas de Desastres Naturais.
+Manual Técnico de Monitoramento e Alertas. Brasília: CEMADEN, 2019.
+Disponível                                                                          em:
+https://www.defesacivil.se.gov.br/wp-content/uploads/2019/05/Manual-Cemaden.p
+df. Acesso em: 06 jun. 2026.
+
+BRASIL. Instituto Nacional de Meteorologia. Dados meteorológicos e avisos
+especiais. Brasília: INMET, 2025. Disponível em: https://portal.inmet.gov.br/.
+Acesso em: 02 jun. 2026.
+
+BRASIL.      Organização   das   Nações    Unidas      no    Brasil.    Objetivos   de
+Desenvolvimento       Sustentável    (ODS).    Brasília,     2022.     Disponível   em:
+https://brasil.un.org/pt-br/sdgs. Acesso em: 29 mar. 2026.
+
+FASTAPI. FastAPI documentation. Disponível em: https://fastapi.tiangolo.com/.
+Acesso em: 03 jun. 2026.
+
+KRUG, Steve. Não me faça pensar: uma abordagem de bom senso à
+usabilidade na web. Rio de Janeiro: Alta Books, 2014.
+
+LEAFLET. Leaflet: an open-source JavaScript library for mobile-friendly interactive
+maps. Disponível em: https://leafletjs.com/. Acesso em: 03 jun. 2026.
+
+MICROSOFT. Documentação do Azure SQL Database. Microsoft Learn.
+Disponível      em:    https://learn.microsoft.com/pt-br/azure/azure-sql/database/.
+Acesso em: 03 jun. 2026.
+
+MICROSOFT. Documentação do Serviço de Aplicativo do Azure. Microsoft
+Learn. Disponível em: https://learn.microsoft.com/pt-br/azure/app-service/. Acesso
+em: 03 jun. 2026.
+
+PRESSMAN, Roger S.; MAXIM, Bruce R. Engenharia de software: uma
+abordagem profissional. 8. ed. Porto Alegre: AMGH, 2016.
+
+PYTHON SOFTWARE FOUNDATION. Python 3 documentation. Disponível em:
+https://docs.python.org/3/. Acesso em: 06 jun. 2026.
+
+
+---
+
+### Página 44 de 45
+
+
+SIMAD. MVP — Sistema Integrado de Monitoramento e Alerta de Desastres.
+GitHub Pages, 2026. Disponível em: https://simadac.github.io/MVP/. Acesso em:
+11 jun. 2026.
+
+SIMAD. Sistema Integrado de Monitoramento e Alerta de Desastres.
+Repositório     do      projeto.     GitHub,       2026.     Disponível   em:
+https://github.com/simadac/SIMAD. Acesso em: 11 jun. 2026.
+
+SOMMERVILLE, Ian. Engenharia de software. 10. ed. São Paulo: Pearson,
+2019.
+
+SQLALCHEMY.          SQLAlchemy         documentation.       Disponível   em:
+https://docs.sqlalchemy.org/. Acesso em: 02 jun. 2026.
+
+
+---
+
+### Página 45 de 45
+
+
+APÊNDICES E ANEXOS
+
+
+Apêndice A — Critérios de Aceitação do SIMAD
+
+
+Código        Condição de Aceitação
+CA01          O sistema deve permitir cadastro com e-mail único; tentativa de duplicata
+              deve retornar erro.
+CA02          O sistema deve registrar ocorrências com protocolo único e status inicial
+              'Recebida'.
+CA03          Toda alteração de status deve ser registrada no histórico com usuário,
+              data/hora e observação.
+CA04          Cada usuário deve acessar apenas funcionalidades permitidas ao seu
+              perfil; acessos indevidos devem ser bloqueados.
+CA05          Alertas devem conter severidade, região de abrangência e período de
+              validade.
+CA06          Avaliações só podem ser realizadas após status 'Concluída'; apenas uma
+              avaliação por ocorrência.
+                           Fonte: elaborado pelo grupo, 2026.
+
+
+
+
+Apêndice B — Indicadores de Sucesso (KPIs)
+
+
+Indicador                          Meta                Fórmula
+Tempo médio de resposta            < 15 min            Soma dos tempos / nº de
+(ocorrências urgentes)                                 ocorrências urgentes
+Tempo médio de resolução           < 48 horas          Soma dos tempos / nº de
+                                                       ocorrências resolvidas
+Taxa de aprovação                  > 80%               (Aprovadas / Total) × 100
+Satisfação média dos moradores     > 4,0 / 5,0         Soma das notas / nº de avaliações
+Usuários ativos mensais            > 500               Contagem de usuários com login
+                                                       no mês
+Alertas emitidos por mês           >5                  Contagem de alertas no período
+(período crítico)
+                           Fonte: elaborado pelo grupo, 2026.
